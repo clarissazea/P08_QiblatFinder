@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KiblatKu</string>
+    <string name="main_headline">Temukan Arah Kiblatmu</string>
+    <string name="main_subtitle">Arah yang tepat, ibadah lebih tenang.</string>
+    <string name="btn_find_qibla">Temukan Arah Kiblat</string>
+    <string name="status_location">Status Lokasi</string>
+    <string name="status_sensor">Status Sensor</string>
+    <string name="qibla_azimuth_title">Azimuth Kiblat Hari Ini</string>
+    <string name="title_qibla_finder">Arah Kiblat</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_refresh_location">Perbarui Lokasi</string>
+    <string name="simulation_mode_title">Mode Simulasi</string>
+    <string name="sensor_available_desc">Sensor accelerometer &amp; magnetik terdeteksi.</string>
+    <string name="sensor_unavailable_desc">Kompas magnetik fisik tidak tersedia di emulator ini. Mode simulasi aktif.</string>
+    <string name="sensor_badge_available">Tersedia</string>
+    <string name="sensor_badge_simulation">Mode Simulasi</string>
+    <string name="qibla_aligned">Arah kiblat sudah tepat!</string>
+    <string name="qibla_turn_right">Putar ke kanan %.1f°</string>
+    <string name="qibla_turn_left">Putar ke kiri %.1f°</string>
+</resources>
